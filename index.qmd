@@ -1,0 +1,10 @@
+---
+title: "TVöD Rechner 2026 — SuE-Gehalt in Kita und Hort verstehen"
+format:
+  html:
+    page-layout: article
+---
+
+![Klassenzimmer in einer Kita](https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&w=1600){fig-align="left" width="100%"}
+
+Morgens in der Kita, mittags im Hort, nachmittags im Elterngespräch: Erzieherinnen, Erzieher und Sozialarbeiterinnen begleiten Kinder und Familien durch den Alltag, während ihre eigene Eingruppierung oft Fragen aufwirft. Dieses Bild zeigt den Arbeitsplatz, an dem die S-Tabelle wirklich zählt. Der kostenlose TVöD Rechner erklärt das Gehalt im Sozial- und Erziehungsdienst in wenigen Sekunden. Entgeltgruppe, Stufe, Steuerklasse und Wochenstunden genügen, um Brutto und Netto nach der Entgelttabelle 2026 zu sehen, gültig vom 1. Mai 2026 bis zum 31. März 2027 für Bund, Kommunen, Pflege und den Sozial- und Erziehungsdienst. SuE-Zulage, Teilzeit, Stufenlaufzeiten und Jahressonderzahlung werden berücksichtigt. Alles läuft im Browser, ohne Anmeldung und ohne gespeicherte Daten. Kostenlos berechnen unter <https://tvoedrechner-online.de/>
